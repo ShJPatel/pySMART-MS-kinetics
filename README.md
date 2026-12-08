@@ -22,7 +22,7 @@ This package includes:
 Install directly from source in editable mode:
 
 ```bash
-git clone https://github.com/spatel472/pysmart.git
+git clone https://github.com/ShJPatel/pySMART-MS-kinetics.git
 cd pysmart
 pip install -e .
 ```
